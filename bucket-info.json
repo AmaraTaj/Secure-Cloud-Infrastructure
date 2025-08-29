@@ -1,0 +1,70 @@
+{
+  "acl": [
+    {
+      "entity": "project-owners-930871287786",
+      "projectTeam": {
+        "projectNumber": "930871287786",
+        "team": "owners"
+      },
+      "role": "OWNER"
+    },
+    {
+      "entity": "project-editors-930871287786",
+      "projectTeam": {
+        "projectNumber": "930871287786",
+        "team": "editors"
+      },
+      "role": "OWNER"
+    },
+    {
+      "entity": "project-viewers-930871287786",
+      "projectTeam": {
+        "projectNumber": "930871287786",
+        "team": "viewers"
+      },
+      "role": "READER"
+    }
+  ],
+  "creation_time": "2025-08-29T10:52:25+0000",
+  "default_acl": [
+    {
+      "entity": "project-owners-930871287786",
+      "projectTeam": {
+        "projectNumber": "930871287786",
+        "team": "owners"
+      },
+      "role": "OWNER"
+    },
+    {
+      "entity": "project-editors-930871287786",
+      "projectTeam": {
+        "projectNumber": "930871287786",
+        "team": "editors"
+      },
+      "role": "OWNER"
+    },
+    {
+      "entity": "project-viewers-930871287786",
+      "projectTeam": {
+        "projectNumber": "930871287786",
+        "team": "viewers"
+      },
+      "role": "READER"
+    }
+  ],
+  "default_storage_class": "STANDARD",
+  "generation": 1756464744633518450,
+  "location": "US",
+  "location_type": "multi-region",
+  "metageneration": 1,
+  "name": "my-secure-backup-bucket-12345",
+  "public_access_prevention": "inherited",
+  "rpo": "DEFAULT",
+  "soft_delete_policy": {
+    "effectiveTime": "2025-08-29T10:52:25.077000+00:00",
+    "retentionDurationSeconds": "604800"
+  },
+  "storage_url": "gs://my-secure-backup-bucket-12345/",
+  "uniform_bucket_level_access": false,
+  "update_time": "2025-08-29T10:52:25+0000"
+}
